@@ -73,6 +73,10 @@ for attr in ('name="description"', 'property="og:description"', 'name="twitter:d
 for attr in ('property="og:title"', 'name="twitter:title"'):
     s = s.replace(f'<meta {attr} content="{title_en}">', f'<meta {attr} content="{TITLE_AR}">')
 
+# AI CFO Hub links open the product's Arabic pages
+assert s.count('https://aicfohub.app/en"') + s.count('https://aicfohub.app/en/') >= 1, 'aicfohub.app/en links'
+s = re.sub(r'https://aicfohub\.app/en(?=["/])', 'https://aicfohub.app/ar', s)
+
 # assets and in-page links resolve from /ar/
 s = s.replace('"./assets/', '"../assets/').replace("'./assets/", "'../assets/")
 

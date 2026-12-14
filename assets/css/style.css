@@ -442,7 +442,19 @@ body.ar .btn-test-all-mq{font-family:"Cairo",sans-serif}
 
 /* Nav: between tablet and wide desktop keep only the booking button and language toggle */
 @media(max-width:1120px){.nav-links a:not(.nav-cta){display:none}}
+.nav-links a{white-space:nowrap}
+@media(min-width:1121px) and (max-width:1320px){.nav{padding:0 24px}.nav-brand{white-space:nowrap}.nav-links a{padding:6px 7px;font-size:11.5px}}
 
 /* Small teal text on light-teal chips: darker teal for 4.5:1+ contrast */
 .sec-tag,.proj-ver{color:var(--teal-dark)}
 .test-badge-count{color:var(--gray-600)}
+
+/* ── AI CFO HUB (founder product) ── */
+.hero-founder{display:inline-flex;align-items:center;gap:7px;font-size:12px;font-weight:700;color:var(--gold-lt);background:rgba(212,168,67,.1);border:1px solid rgba(212,168,67,.42);padding:5px 13px;border-radius:20px;margin-bottom:14px;transition:all .2s}
+.hero-founder:hover{background:rgba(212,168,67,.2);border-color:var(--gold)}
+.hub-meta{text-align:center;font-size:13px;font-weight:600;color:var(--gray-600);margin-top:28px}
+.hub-cta{margin-top:16px}
+.btn-line{display:inline-flex;align-items:center;gap:7px;background:transparent;color:var(--teal-dark);font-family:"Sora",sans-serif;font-size:13px;font-weight:700;padding:10.5px 22.5px;border-radius:var(--r);border:1.5px solid rgba(1,126,132,.45);transition:all .2s}
+body.ar .btn-line{font-family:"Cairo",sans-serif}
+.btn-line:hover{border-color:var(--teal);background:var(--teal-light)}
+.exp-logo-ic{display:flex;align-items:center;justify-content:center;font-size:20px;color:var(--teal);background:var(--teal-light);border-color:rgba(1,126,132,.22)}
